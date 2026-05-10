@@ -26,7 +26,7 @@ export default function HomePage({ favorites, toggleFavorite }) {
       const data = await res.json();
       setMovies(data.results || []);
     } catch (err) {
-      setError("حدث خطأ أثناء جلب الأفلام");
+      setError("An error occurred while fetching movies");
       console.error(err);
     } finally {
       setLoading(false);
