@@ -58,7 +58,7 @@ export default function MovieDetails({ favorites, toggleFavorite }) {
       setMovie(movieData);
       setVideos(videoData.results || []);
     } catch (err) {
-      setError("حدث خطأ أثناء جلب تفاصيل الفيلم");
+      setError("An error occurred while fetching movie details");
       console.error(err);
     } finally {
       setLoading(false);
